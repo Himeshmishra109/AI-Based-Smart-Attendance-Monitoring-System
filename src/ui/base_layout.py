@@ -1,3 +1,4 @@
+# Frontend
 import streamlit as st
 
 def style_bg_dashboard():
