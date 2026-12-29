@@ -94,7 +94,7 @@ This diagram illustrates the module organization; the exact runtime call flow de
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/2k24csaiml1b2414254-lgtm/EasyAttendance-main.git
+git clone https://github.com/Himeshmishra109/AI-Based-Smart-Attendance-Monitoring-System.git
 cd EasyAttendance-main
 ```
 
