@@ -128,6 +128,9 @@ http://localhost:8501
 
 GitHub: https://github.com/2k24csaiml1b2414254-lgtm/EasyAttendance-main
 
+## Landing Page
+Vercel: https://easy-attendance-landing-page.vercel.app/
+
 ## Future Improvements
 
 - Improve attendance reporting and analytics
