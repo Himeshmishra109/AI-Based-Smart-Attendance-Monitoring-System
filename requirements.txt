@@ -12,7 +12,7 @@ setuptools>=70.0.0
 supabase #provied us database in free
 bcrypt
 
-segno #for qr code generating
+segno #for qr code generation
 pillow #helps in image preprocessing/resize and many more features
 
 librosa  #load and edit audio files
