@@ -129,7 +129,7 @@ def create_attendance(logs):
     response = supabase.table('attendance_logs').insert(logs).execute()
     return response.data
 
-
+#Complete db
 
 
 def get_attendance_for_teacher(teacher_id):
