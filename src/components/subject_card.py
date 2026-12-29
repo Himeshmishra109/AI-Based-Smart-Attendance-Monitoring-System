@@ -16,3 +16,4 @@ def subject_card(name , code , section, stats = None , footer_callback = None):
     if footer_callback:
         footer_callback()
     
+#complete
